@@ -1,0 +1,47 @@
+Report created: 
+	12/11/2026	3:34:15 PM
+
+Project name: mg1-lia.aep
+
+Source files collected to: 
+	E:\vanier\motion-graphics-2026\project-3_animated_story\mg1-lia folder
+
+Source files collected: All
+
+Collected comps:  
+	mg1-lia-frog-atck
+	frog 2
+	frog eye closing
+	front wing/fly.ai Comp 1
+	back wing/fly.ai Comp 1
+	the slap!
+	fly-slap
+	fly-slap 2
+	TheSlapNoBreak
+	TheFinalSlap
+	
+Number of collected files:  6
+
+Size of collected files:  24.0 MB
+
+Collected source files: 
+	E:\vanier\motion-graphics-2026\project-3_animated_story\background-1.jpg
+	E:\vanier\motion-graphics-2026\project-3_animated_story\backgroundLarge-1.jpg
+	E:\vanier\motion-graphics-2026\project-3_animated_story\fly-slap.ai
+	E:\vanier\motion-graphics-2026\project-3_animated_story\fly.ai
+	E:\vanier\motion-graphics-2026\project-3_animated_story\frog.ai
+	E:\vanier\motion-graphics-2026\project-3_animated_story\the slap! (0-00-00-53).psd
+	
+Number of missing items:  2
+
+Rendering plug-ins:
+	Advanced 3D
+	Classic 3D
+	
+Effects used:  2
+
+Effect:  CC Particle Systems II
+	
+Effect:  Puppet
+	
+

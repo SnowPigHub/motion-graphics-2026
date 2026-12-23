@@ -1,0 +1,1003 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE sesx>
+<sesx version="1.9">
+
+  <session appBuild="27.0.1.2" appVersion="27.0" audioChannelType="stereo" bitDepth="32" duration="1440000" sampleRate="48000">
+    <tracks>
+      <videoTrack id="0" select="false">
+        <trackParameters trackHeight="53" trackHue="-1" trackMinimized="false">
+          <name>Video Reference</name>
+        </trackParameters>
+        <videoClip endPoint="265600" fileID="0" hue="-1" id="0" lockedInTime="false" name="logo-animation-no-sound" offline="false" select="false" sourceInPoint="0" sourceOutPoint="265600" startPoint="0" zOrder="0">
+          <videoFormat fieldType="0" height="1080" parDenominator="1" parNumerator="1" pixelType="0" sampleSize="1" timeScale="60" width="1920"/>
+        </videoClip>
+      </videoTrack>
+      <audioTrack automationLaneOpenState="false" id="10001" index="1" select="false" visible="true">
+        <trackParameters trackHeight="160" trackHue="160" trackMinimized="false">
+          <name>Track 1</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="stereo" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="false">
+          <trackOutput outputID="10000" type="trackID"/>
+          <trackInput inputID="1"/>
+          <component componentGuid="b9ba17e6-ff5c-4435-927b-45b8320ff5eb" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="f16206df-1fac-4224-87b8-5342c517e5dd" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="1ed15826-b174-404d-a6d4-b37c068a6f8f" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="3ca6b605-c2e0-44d5-b1f0-a5a26c2633a2" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="-1" crossFadeTailClipID="-1" endPoint="265600" fileID="0" hue="-1" id="0" lockedInTime="false" looped="false" name="logo-animation-no-sound" offline="false" select="false" sourceInPoint="0" sourceOutPoint="265600" startPoint="0" zOrder="0">
+          <component componentGuid="aaef314c-52c4-4ea0-be5b-eb90abdb5343" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1">
+              <parameterKeyframes enableSplines="false" readOnly="false">
+                <parameterKeyframe sampleOffset="166008" select="false" type="linear" value="0.64999997615814208984375"/>
+                <parameterKeyframe sampleOffset="265600" select="false" type="linear" value="0.64999997615814208984375"/>
+              </parameterKeyframes>
+            </parameter>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="0c07648d-b8f9-4904-be15-8d2f66403cc3" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="71486773-21d2-4170-aa04-be5f2faccc6c" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0">
+              <parameterKeyframes enableSplines="false" readOnly="false">
+                <parameterKeyframe sampleOffset="36112" select="false" type="linear" value="0.5"/>
+                <parameterKeyframe sampleOffset="58884" select="false" type="linear" value="0.60326087474822998046875"/>
+                <parameterKeyframe sampleOffset="59423" select="false" type="linear" value="0.5"/>
+                <parameterKeyframe sampleOffset="82196" select="false" type="linear" value="0.6059782505035400390625"/>
+                <parameterKeyframe sampleOffset="82600" select="false" type="linear" value="0.5"/>
+                <parameterKeyframe sampleOffset="125988" select="false" type="linear" value="0.5"/>
+                <parameterKeyframe sampleOffset="125989" select="false" type="linear" value="0.24309392273426055908203125"/>
+                <parameterKeyframe sampleOffset="137846" select="false" type="linear" value="0.5"/>
+              </parameterKeyframes>
+            </parameter>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="19807" shape="24" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="265600" shape="10" startPoint="164540" type="log"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+            <channel index="1" sourceIndex="1"/>
+          </channelMap>
+        </audioClip>
+      </audioTrack>
+      <audioTrack automationLaneOpenState="false" id="10002" index="2" select="false" visible="true">
+        <trackParameters trackHeight="160" trackHue="267" trackMinimized="false">
+          <name>Track 2</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="stereo" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="false">
+          <trackOutput outputID="10000" type="trackID"/>
+          <trackInput inputID="1"/>
+          <component componentGuid="f2d35e81-e6db-4514-b6c1-6f8595e59711" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="2391f17b-4367-427c-8961-0c429bd4ae60" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="8dfa454d-d446-420f-b79a-6592bf4e850c" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="99f03d6c-57de-4576-91cd-ddbbf1a33852" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <effectsRack preFader="true">
+          <component componentGuid="3d368c50-d2bc-481e-9e5b-927535d04460" componentID="Audition.ComponentGroup" id="rackMix" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <component componentGuid="54f97050-2a75-4874-b134-f3932453016c" id="rackInput" powered="true">
+            <parameter index="0" parameterValue="1"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <component componentGuid="d9565672-ee37-4345-af08-6d31e0b173d2" id="rackOutput" powered="true">
+            <parameter index="0" parameterValue="1"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <slot powered="true" slotIndex="0">
+            <component componentGuid="c6e8682f-7dcb-4346-8ef4-6459102ce1fc" componentID="f14fee7d-fe5f-4202-b790-f53209e56411" editorHeight="306" editorLeft="933" editorTop="777" editorWidth="463" name="Amplify" presetName="(Custom)">
+              <busConfig><![CDATA[{"in":[{"layout":[100,101],"name":"","type":0}],"out":[{"layout":[100,101],"name":"","type":0}]}]]></busConfig>
+              <parameter index="0" name="Channel Count" parameterValue="0.0625"/>
+              <parameter index="1" name="Link Sliders" parameterValue="1"/>
+              <parameter index="2" name="Left" parameterValue="0.5189397335052490234375"/>
+              <parameter index="3" name="Right" parameterValue="0.5189397335052490234375"/>
+              <parameter index="4" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="5" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="6" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="7" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="8" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="9" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="10" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="11" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="12" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="13" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="14" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="15" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="16" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="17" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="18" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="19" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="20" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="21" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="22" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="23" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="24" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="25" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="26" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="27" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="28" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="29" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="30" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="31" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="32" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="33" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="34" name="Link Keyframes" parameterValue="1"/>
+            </component>
+          </slot>
+        </effectsRack>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="-1" crossFadeTailClipID="1" endPoint="53713" fileID="3" hue="-1" id="0" lockedInTime="false" looped="false" name="universfield-swoosh-028-487856 48000 1" offline="false" select="false" sourceInPoint="0" sourceOutPoint="34023" startPoint="19690" zOrder="0">
+          <component componentGuid="54e2d2ce-ad63-4abc-9de9-ce797d95b787" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="cdb1e123-215b-485c-acf5-4c0bcc366700" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="25fa98e4-77a2-485a-b5f7-b566cc53084e" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0">
+              <parameterKeyframes enableSplines="false" readOnly="false">
+                <parameterKeyframe sampleOffset="387" select="false" type="linear" value="0.3369565308094024658203125"/>
+                <parameterKeyframe sampleOffset="26124" select="true" type="linear" value="0.5"/>
+              </parameterKeyframes>
+            </parameter>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="0" shape="19" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="34023" shape="19" startPoint="30288" type="log"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+            <channel index="1" sourceIndex="1"/>
+          </channelMap>
+        </audioClip>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="0" crossFadeTailClipID="-1" endPoint="85076" fileID="3" hue="-1" id="1" lockedInTime="false" looped="false" name="universfield-swoosh-028-487856 48000 1" offline="false" select="false" sourceInPoint="0" sourceOutPoint="35098" startPoint="49978" zOrder="1">
+          <component componentGuid="cf0df1ff-0342-4389-b2b4-e3186cd5bce7" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="1523c0a0-0748-44f4-986c-abc03fdca4a8" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="63714078-f49c-4b56-9821-bf97cadb878d" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0">
+              <parameterKeyframes enableSplines="false" readOnly="false">
+                <parameterKeyframe sampleOffset="148" select="false" type="linear" value="0.239130437374114990234375"/>
+                <parameterKeyframe sampleOffset="956" select="false" type="linear" value="0.24728260934352874755859375"/>
+                <parameterKeyframe sampleOffset="26557" select="true" type="linear" value="0.5"/>
+                <parameterKeyframe sampleOffset="26558" select="false" type="linear" value="0.5"/>
+                <parameterKeyframe sampleOffset="27771" select="false" type="linear" value="0.5"/>
+              </parameterKeyframes>
+            </parameter>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="3735" shape="18" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="35098" shape="19" startPoint="35098" type="log"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+            <channel index="1" sourceIndex="1"/>
+          </channelMap>
+        </audioClip>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="-1" crossFadeTailClipID="3" endPoint="122383" fileID="3" hue="-1" id="2" lockedInTime="false" looped="false" name="universfield-swoosh-028-487856 48000 1" offline="false" select="false" sourceInPoint="0" sourceOutPoint="32440" startPoint="89943" zOrder="2">
+          <component componentGuid="08a59149-24b8-4227-b365-31d06ae98c57" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="fb14466d-8d80-4eea-812c-bb3dab794cba" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="ab59b2e4-93db-402b-87f4-cbaadcfde708" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="0" shape="18" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="32440" shape="19" startPoint="19593" type="log"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+            <channel index="1" sourceIndex="1"/>
+          </channelMap>
+        </audioClip>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="2" crossFadeTailClipID="-1" endPoint="137799" fileID="3" hue="-1" id="3" lockedInTime="false" looped="false" name="universfield-swoosh-028-487856 48000 1" offline="false" select="false" sourceInPoint="0" sourceOutPoint="28263" startPoint="109536" zOrder="3">
+          <component componentGuid="191f4b9b-c88e-4c3f-9221-f3cca166ac44" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="ddaf044e-9f80-46e9-880d-afa3b3422bb7" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="50b5271e-cf64-4d7b-be84-bb78175bc2f5" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0">
+              <parameterKeyframes enableSplines="false" readOnly="false">
+                <parameterKeyframe sampleOffset="0" select="true" type="linear" value="1"/>
+                <parameterKeyframe sampleOffset="18878" select="false" type="linear" value="0.5"/>
+              </parameterKeyframes>
+            </parameter>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="12847" shape="18" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="28263" shape="19" startPoint="28263" type="log"/>
+          <clipStretch adaptiveWindowSize="37" pitchAdjustment="0" preserveFormants="true" stretchMode="rendered" stretchQuality="high" stretchRatio="0.8500661693936477636412973879487253725528717041015625" stretchType="solo" transientSensitivity="40"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+            <channel index="1" sourceIndex="1"/>
+          </channelMap>
+        </audioClip>
+      </audioTrack>
+      <audioTrack automationLaneOpenState="false" id="10003" index="3" select="false" visible="true">
+        <trackParameters trackHeight="160" trackHue="51" trackMinimized="false">
+          <name>Track 3</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="stereo" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="false">
+          <trackOutput outputID="10000" type="trackID"/>
+          <trackInput inputID="1"/>
+          <component componentGuid="c4b0564f-6ed4-4399-ae0a-67e7ce19bbda" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="62a10f7c-c184-4d57-8ddf-f3cb3fad98e8" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="68632bf7-3803-4564-b901-66a93db1e1f0" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="da9f7194-f415-4c28-ab28-697de531cefe" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+      </audioTrack>
+      <audioTrack automationLaneOpenState="false" id="10004" index="4" select="false" visible="true">
+        <trackParameters trackHeight="160" trackHue="182" trackMinimized="false">
+          <name>Track 4</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="stereo" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="false">
+          <trackOutput outputID="10000" type="trackID"/>
+          <trackInput inputID="1"/>
+          <component componentGuid="33d71680-087e-4349-ab39-1aa351129b1e" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="3d621500-b0e8-44a0-9a07-bee6720b75de" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="08346945-98f0-4ff3-a974-2d51d53cb741" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="6d9c45f3-a0f4-4fb1-9f8f-fc1853f6479f" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <effectsRack preFader="true">
+          <component componentGuid="c5a8267f-68ff-44bd-b124-9aa98b4837fe" componentID="Audition.ComponentGroup" id="rackMix" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <component componentGuid="e2c5d32e-6727-4a5f-bffb-4b7095f42031" id="rackInput" powered="true">
+            <parameter index="0" parameterValue="1"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <component componentGuid="f6eb21eb-db36-456c-a888-dae03a6cbc52" id="rackOutput" powered="true">
+            <parameter index="0" parameterValue="1"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <slot powered="true" slotIndex="0">
+            <component componentGuid="f6483501-efd8-4f93-9a5e-af069d842aa7" componentID="f14fee7d-fe5f-4202-b790-f53209e56411" editorHeight="306" editorLeft="1049" editorTop="543" editorWidth="463" name="Amplify" presetName="(Custom)">
+              <busConfig><![CDATA[{"in":[{"layout":[100,101],"name":"","type":0}],"out":[{"layout":[100,101],"name":"","type":0}]}]]></busConfig>
+              <parameter index="0" name="Channel Count" parameterValue="0.0625"/>
+              <parameter index="1" name="Link Sliders" parameterValue="1"/>
+              <parameter index="2" name="Left" parameterValue="0.5643942356109619140625"/>
+              <parameter index="3" name="Right" parameterValue="0.5643942356109619140625"/>
+              <parameter index="4" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="5" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="6" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="7" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="8" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="9" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="10" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="11" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="12" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="13" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="14" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="15" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="16" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="17" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="18" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="19" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="20" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="21" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="22" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="23" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="24" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="25" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="26" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="27" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="28" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="29" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="30" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="31" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="32" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="33" name="" parameterValue="0.666666686534881591796875"/>
+              <parameter index="34" name="Link Keyframes" parameterValue="1"/>
+            </component>
+          </slot>
+        </effectsRack>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="-1" crossFadeTailClipID="-1" endPoint="190073" fileID="1" hue="-1" id="0" lockedInTime="false" looped="false" name="finger 48000 1" offline="false" select="false" sourceInPoint="190086" sourceOutPoint="226559" startPoint="153600" zOrder="0">
+          <component componentGuid="185efd7a-8619-4bbc-a437-d6acf9af09e6" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="c34aa42b-35f4-4990-a440-5cb7452317dd" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="759111a2-d83e-427e-8d9d-970fbebf7b5e" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="0" shape="19" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="36473" shape="19" startPoint="36473" type="log"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+          </channelMap>
+        </audioClip>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="-1" crossFadeTailClipID="-1" endPoint="277393" fileID="1" hue="-1" id="1" lockedInTime="false" looped="false" name="finger 48000 1" offline="false" select="false" sourceInPoint="156129" sourceOutPoint="190086" startPoint="243436" zOrder="1">
+          <component componentGuid="3a91da5f-a913-4d8e-9c69-0a0833cc454c" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="6d0399d8-bf19-4e84-a0e1-492ac8dcafc3" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="eaf5514d-8391-4d3b-8818-8becf05bf0e1" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="0" shape="19" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="33957" shape="19" startPoint="33957" type="log"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+          </channelMap>
+        </audioClip>
+      </audioTrack>
+      <audioTrack automationLaneOpenState="false" id="10005" index="5" select="true" visible="true">
+        <trackParameters trackHeight="160" trackHue="294" trackMinimized="false">
+          <name>Track 5</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="stereo" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="false">
+          <trackOutput outputID="10000" type="trackID"/>
+          <trackInput inputID="1"/>
+          <component componentGuid="5a2a2cd2-2267-4bf1-a5e4-5e3a0504c2c0" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="8a14d753-b75e-442f-8472-77221c2445ad" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="28c34300-2403-4af7-9de7-476f646d5e6a" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="3aa090b0-0ef5-43fc-9fde-cc21900db3e6" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <effectsRack preFader="true">
+          <component componentGuid="73a4d593-76d8-4f55-a3af-655678ae91a4" componentID="Audition.ComponentGroup" id="rackMix" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <component componentGuid="9863c154-67ec-41f4-9832-d830f61af938" id="rackInput" powered="true">
+            <parameter index="0" parameterValue="1"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <component componentGuid="5b79127e-5264-424e-9c02-402cca6a7628" id="rackOutput" powered="true">
+            <parameter index="0" parameterValue="1"/>
+            <parameter index="1" parameterValue="0"/>
+          </component>
+          <slot powered="true" slotIndex="0">
+            <component componentGuid="ba18c6bf-4d34-4805-9c5f-abcd2e19d68d" componentID="c6762838-e451-4d22-9c90-b0eaa734605a" editorHeight="477" editorLeft="969" editorTop="458" editorWidth="622" name="DeNoise" presetName="(Custom)">
+              <busConfig><![CDATA[{"in":[{"layout":[100,101],"name":"","type":0}],"out":[{"layout":[100,101],"name":"","type":0}]}]]></busConfig>
+              <presetChunkData><![CDATA[AiBuYWZldFMHAAAArKoqPwAAAAAAAAAAAAAAAAAAAAACEAAAJ9H5y/8TBD+GSV/H4+IbQMUHmMTVAxhALm3C2uawR0DAMmDnOm9HQExewlSd4kdAW61gpJNSPEBG/am3kmVjQEPVd+jIbVNAIMrrmYEARECNGo/5b1NIQJ3WVEUr6BpA5Nly05TDL0AW6ETeBSAYQHC7IYHKCFJA3bFnzRU/IkCgZdIns7QwQPOGbeM6OUJAS7TOpfJoTUBNacBDF3EYQBReWnlu7DdAsKMLIeE2VEBkpm6XIaYNQEdoAylNEkNAdd5hQ6iCMkAXOuhlo70PQPuWnri/MzNAEDUOAT+SJkC8FFDVIUlEQF7AopslrExANxgeVJH/ZkCSM9ry23ZSQG8kw2+eEhdAF4LE3ZbzM0A5gvL3A44JQCFd0iWPqDVAl4H5bS9ITEAWOB2PkHNLQPop/OmTJxNA06wUTGCNKUDf7qhZqTU+QGd0ITlRD1FAAKgfuirtRkApfw0c1Kk7QK7xEVxEcjlAvi9XU34EJ0AbyZL6DSJOQCTu+XibAOg/hkZKJS0/PEAmMs0nrrI3QEKqXWP9vUJAK0/kVbHaLUC3kJ4RWj8QQCgbhXeI/yZA7kW2ttiIP0DvithRp5UxQMZzltyTuTxAT71MsbiL8j/oOuihd95AQO4NiyvoNy9AR4R9pcUCIEBa+uRTXuDlP6okMjjF/dA/BFy53Yus9T9oxZO8c8w9QJhgvAL10TpA9eb1yzsa6z/VAJKY95UkQKxLB9FrUS5ACp/LrUHJMEAcQV/EskoUQPD9pm19SMY/73A26pOvAUBLTU44rWoRQHkPwPtyy7c/l8CVzx0V8z9pNWtsuPewP9QfJyN52CFAR//hdSHdxj/g3SYjs07gPxWQueMGyBdAc85VZv7tJ0AfzaUtsJUUQLg+s09IJ9I/t6SSF/nk1z88XXS9TYzXP2i4dsM5NuM/d7Dj7Ut+7D8KauRrDfoiQOSWvImiHsg/7u7QNsC0IECU36yKuYjWP8y90x/iI7U/6M66D5o2I0CXHGVfovYmQDU36mNPHCFAje2IfDOCGUB/fi9v0E8kQLGYvz9UMC9Aq6s4G+DRHEBJf2nz0jDRP50fdLWCsOE/SsApZg9mxD9NLEEHWssrQLLv5Py8L9o/RWOL7ZCHuD8tqZlxzeC3P2Dtp/y2OsQ/EOy0Jv1sF0BcESQ1x9clQHOMB/WHFtg/LeaqcTp7GkC+kcKpdObQP2aF3mD2MuA/atTLik3DFUBLN5uC+068P363Qz+eHac/CDNsczCytD+Vkooohra+Px8bcelb9+U/tw58FYg/yT/E5Y6Qkw4aQM0WCvIAWsQ/W7dp7KHVA0CDAdtMmm7sP0i+CBQUeRFAnnWfX9EJDkCCn+VDR8nGP8HPRr1R68M/Hk07mhlJwj/HzX/9bybPP0w7Yq6dfLc/0C7WHYqG5T8ahooMqvnHP3ZT7/htMuM/FHpTuLrSIkAG+Qy8Vo3gP8YY6COubKY/HjiIFG1tDUDq9ZQhc2vhP167QxYJdqo/zjLTCOTfsD/7RFsAInqdPw3yQffy4Jk/bUI3BB1WiT/Vip34tN+APzBPWCwCuYY/PZadK2s7kz/0PawIGzmQPwzBQfXocpA/u6d6prUPpj+wyQjWL8vBP4tauJEsor8/RYhzaU4xrT+2mAB+Ms6oP2rAT6jWNpk/rQXzqulxkD/HiaU0Hj6hPx46R9jaZ4s/3GSp9u6t9T/jGUWryKjAP+BqBqJ6Sqo/4sAcpFIOBECZFWMV1h3IP0laTaFF4Kc/Q4pCx33FkT/csmUzq5WKP8XcsAimEbA/fjZqZPRmpD8C/Yb9OlWVP/sJer/+ApQ/ql5aJzrwkz/x0ED5GIimP+RZJoXAEp8/lq/GIbenkz9Wd6NPNISJP2D+ANYtA4M/zEj7ZiK7gz8IkjJLTB6XP3qB4JgpP4U/Y/w72r/WgT+JzwwAFOGHP4y27TQ6+pw/NcPtHIygkT88vk1lpkCMP+I4dLrjypE/qPufrA1Phz/LmdcmtKiKP99+AsAb7oE/MGhhy1GQgj9f16GxZDyCP5JKqkzTCIM/y6hA4tJwkT8Ri3uaVUOPPyiCrt+X4I8/9foobE8X6z9Gnb/r5W6RP/+1Z3yH4+Y/egl7cFEYlz/sdJQnZrugP6YdNtS8xZI/EvKgTEUwrz/5SpdTgrHzP3LUX3FZvJ4//JSFm7naiz+H6Or/+j1+P7hU8mudf4c/NtQCM+17lj9PslxRIKiUP5+RuUpSzIs/1vBfWYV9qT9lpnAWBseVPywjKMefN6E/U2YZJNjCkT+ufVZ0BfSHPwcMv8VVG4k/HpddI5aupj/r13ErI8unP9eXUvLzbsk/4lFkEriOmT8zF9whu4qbP6oYLvC3bPM/qnum717Dnz/s4XWCZiSZPygXo14TAqA/wjgJHICEoT9kXlygOWyiP408FpDNSJs/gq3Hg0BKij9kvLVR/o6FP2NPVMKV1vY/nQOFtCMSlT8LCiZ+OUqXP8aPdUFB7JE/N7YNnZpegD+0DUXACDSLPwZDLO90MJo/xvPWLzM6oT/valggZySVP8ZRqkkni4Q/i1Mu7mjphT/l7hK3Ma+RP39ykVKxWt0/47ZR3oWskD98xRSd1YqEP8RX6qiHInA/vPXH9okelT9c+ixORaiIP+9YpwQjzXs/e9ddVNr2dT8BKh7TScB4Pyx0pEsUyn0/BwPUULsMhD8URvqJBB2MP/BGJX1HrY8/5Ge2K+4Agj8aeGayZ53UP2mDuU9hUog/8CVmnVYOkz+JDgVdu0mIP7wWq2ivSYA/e8CQ/pXNjD9TahD9FMCJP8iynZD9CHc/MG7fUSjjdj8SdT0KqopwP2k9lWmeiIE/bxFt3KSPiD/9qscEk1V8P47012rLm3s/0JJoUabZcD9E7JqmOGtsPyrKDee2S9A/fgPQmlNrcD8GjKdJXrZwP7odlNb3fX8/bK/4EQPufT/F0BvIx2VvPxXOfrDSM3Q/omonsHWUdD/4DjFx3WmGP2U1tkiCWaY/g0TKmR6/lD+X/2UXuAKdP0uoNIKCPYQ/5zznEj6Kjz8lJ/EFGlaePzOxg5afQac/Xx+Z2B6hjD8xuT5LGA56Pz3123FXon0/uouy5r8zgD98n8WLw9B1P86l9BSoGHo/NufbiaSfcj8P1BaELwZ6PyQTLA38JZk/HVBooi0aqT+60K2LIETwPyHasDJLVZY/7ZCari5jgj/f1p+629tuP3LtROhTA3E/qXs/HI1Vbz+DKQAliKZnP7ZnNs3WO2c/A0QyuborZT9CKqZTqG9pPzqkBOHqm3U/dDXEbUy00D+MvOre+g1sP3h/84Q1vm8/yPRd9ZUHcD81UfaiJupqP3o5yt3dT10/FFs4k+loUT9srQ5DWLJZPzDAZ7reuWA/TvQt0NcbUz9JVsCX25pRP/UqYw5Imlg/Xfn46brZaz//WOj+flxzP+z1hka6mGg/aD1Ci1rpYj+01NJas51gP/m0xc5WylM/t9Pdn3M2Rz+mpxU8ylJBP2XXkuK3Ij0/05aWDSVDRj/WvnE7RbxhPw5axZIVVGU/o3u9H54VbD/0MqQJUcdgP1ltGhEM4lY/fprqx1QxWj+dexr/PWxZP6Cu3OKwoFA/ncczBAtTWz9GiCShbYNjPw51DhMYFGY/mHFZeWxbYz9S+1otRKddP31X1F6aA2g/JgVMZzP6bz9AbzjBVUJxP6P0BwgOBGo/xZBJ+IYpUz/chJsSujZHPzr+WGiMaVo/eW4SxseiXj8ULiKXbw9kPzoS6RgVDE0/T+Ene4xVTD+cWxYBHXRPP7SoJHCca1E/YO6aoT/JTD8b5j223KFBP2Kn8Zx5gEs/PfrgcVAqVj8mr8POtBxVP06Rtj+NS0Q/rm3tpTtmLz81VMcHf/0yP9K37nInfkQ/TCPMGEONRz9aFgbVVk1EP61QiRWmDT4/xhLwXeK3PD/2s4vN6bY+P16RR5ShITw/wNf4swRLPj8HY/bxYl0+P37E0xcnI0A/L8mmDVC1QD/a0O8fN1s2P0fa1maj8yw/mqwbxyVhJj9K0E2Q84w3P/0wKy7j+Do/aX7tbxFLOT+m+vG/DrUoP3+qCPGQcDU/kfIAer5aRD+jUqXtfXpCP3xFpxf/AUs/1ztvsbYhXz9DCreeTwNRPzoK4bUbPVM/XElgU1o6TD8emXtqM6pNP3J4d4xiq0c/9kVIaRpKRD8oETlqM3FIP/rW40nw7E0/vz0prKRQUz/P8N9afL/FP0OBiFpKBT8/xn0IIRoGSD/l/rkl0ctSP+Ujs+m7J1E/5uQnug0ITD9+FkU5cQxZP2v3VZ0SEWQ/bF+WGgAdWz95/3yKB3xSP9kKM7qIrVU/0Mz5UvO1UD/UPpPLoTFUP2wAueJ4dlY/MA4qquwJTT/0QAeIXZRAP3hSqg/42Tw/5lkAhKbJQT9fb2spaIotP4blBSI8GUA/VrnMXPEgRz8II8P3HMZDP7wN2QlmrkI/1qH6upcRSD80r2G69qI2P2yxP28UOUE/sYrKA2bATT+ANBeQEntUP7u7kZdZi1A/viu7vBfkQT/VtPlIGKY5P/j6Av0lxUc/hwBIPpB7RT+A0LBwPfxRP22xeq0zeVA/eH5ZSTHhUj/QKA334WlXPwr7y3r3mTY/LEPWTf4RQj/yleVzhkddP2/a2WHlA1Q/v+V2wicVVz8lS8yUwiBnPzjzr89kYGg/tp0ayfuwQT/I/v3zk0VJP7xgPKZVulI/fiZn7+cCVD9hoBO6lG1TPymPn/C2X1M/evjN7N59Sj+vZ8AG0i5GP3XS5eGIukw/WeHiRk2ZRT9hmCvAFVI2P10ZWAqorzE/SwNUqRyNTD/o0jeROcRVPxCOMeyfhlE/YEKhV7hAOT9YlJj5iwQrP1+McIk1YjM/rLcoaM9+Nj8W5zfTb5hKPzNN0eROE8E/JP3Kq3VwTj+akqWakNlEPy9lG4X18zc/xNv4/2RiOz/XfVgLCF41PzbRYrNjjjU/+Oq5jkfYRD9Azgm1e1VJP+T7i9uRxkU/GBJM61UQLT+gPqa4sZAwP7Q4pKY1C0A/QljW3BnRSz9/Vix/xJRPP8vUT9haDz4/8BmapctAJT8Cvs+/94s5P+wdMVwiEUA/mNmudbYuPT+AQ0NcEzo1P7EwDO/BuDI/YXeyb1VfMT+K78pimHFAP6Ot9faYNTY/VgATHv63MT/GOX9HgvovPzMHMuRkIDU/lqyIxw0rOT/NloWnvRxAP504AzgtwkQ/Mv//1SjMQj9f7cFfLo9CP+1orW90LDI/ugxBjG2BOD9iOYuONSg3P0a74mXD2Tc/T97csmDDMz8BqR4zWL82P3IdLxYiOjo/tXSCOAYKMT9b9TwZFyMtP+pFzS+6fkI/aY4WdEKLQj9wlACq3sA6P/lu7ArB/zI/1/pAnhTkKD/PObbnwIExP89BFMJsmjI/Om5IINZCJz9BEJFqTsohPy71t4AQ3yM/6gwgstDzMD+kydfvqDs6Pyk2CqSahEI/sNgApxjYQT/7Ggz6D0s5P0Eq935Zfjo/NvrRtx86Nz+Sk6EcqJ46PzOpNa947TI/9mvnyDhaPT+IjZ98k5IePyJWOqhU2T0/F6NVvPCuOz/Obmm0RVEuP9LO4K4HYDc/44+xLjKyPj8qN+crcORAP09zl+/Z6Tg//1TMWJHYID+/aAdWfnIgP0F1/g+KTiA/o1LMEOsUHD9HceggDnQMPyxxmlv79hk/kW3QQTevMj/U9tOZeEg6P2MVOUB+1zI/Hsmh1FxmJT8lVL+mnVYSP1YM0fpHqhI/9EHb793bKD+U6+0n+SU1P3b67o1XRDE/iNkJgFoEOz+0FUkTqqYjP71PKW9YTSQ/BINkBSHkID8v30L6HcgpP8m7gCKbYB0/2Ed+fzh5Kj+AzXxB4EQpP2Ct+ldMRDI/GPbzFN7qLj+tFeo2TDMnP+ovyR66HC8/ApLjfBpwnD9N4g+SUAw7P96ikDfrNzk/lQddYHVVJD/kN69IGaIyP/CMiAjgt0E/xNtsgtxPRD/VdL7eoks9P6yt5VFphTQ/WjK04qTsIz/m2WbaqKIpP2X6yz54Mic/7wEuA9x9JT/eBS1OBDAfP2y6Sa2gwCw/Hc7SgUUeLz/OOxriV8Q3P+CuFKNPXCg/cqjT9ZQFIj9+WMH4QpYjP8OzhJAn6DQ/qxaw++ZpOz8uDmS5s0A2P9CRKRFaXCk/4eZIYoWnJT/Qq+gyjvYqP0rZkNNgjys/LwgFEF6yHj++vKDuKOAOP9LuhtStExQ/2tdo9eXrGz/97eUGfsYkP4QM/N/a4iY/cvN5fMyPJj815ohRQ9AuPyj/48OL0So/SYiWErlfJT93SkVyY2ksP0kZK9ynZjE/74mFftl+MD+K1VbUPgQ1P3qyO+PowjE/OeuyhTkaFz848T7p+kEkPwHq0P155i4/gTo4IYMHMz8WQe8/QzAlP2B01M4aGyM/HUHHb+IJKz+cfjM3GskxP4NsuNwWizA/Ntg76LAuIT/MKtgz7pUcP05wCSpXEiI/V2XFY2RLKD9Ez4rK3awuP+rxvOszzyc/4Q5qkWdWID8sg0Tn4vgiP5yZ1jX5fSc/UDv3lR97Kz9TZxBfxGkxPz73dA1XsCU/nTGO2Z/yHD8advpcEUASP3+JvKE6cBY/mzBntHCfET8Dp6S8FP0PP2Dbz+Ro1SE/boXj3hJdKj+04I9yatMxPzyZqpAKOyM/rKfSc9eKIz9Vyrt9XMInPxjgwr2hHzM/sPKvZUVlMT+kKSlcyYgqP9FTHJBTZiA/bGbHGtwQIT/oqHNo6hMePz5lUguBKiI/SmMveiTwJD8+2329U88tP5TF1kB5KzE/um5mBl7COD8zcqWWfJFFPw7WR/B5Rjg/PuZraVZRIj//nK/xqI8hP6POTzK5uCI/pO+KSw0pHT+HfonK6i8NPwfASzQ+xxE/KfJYM2CzKD+2cW/zhzQoP1NZH8zf2yY/kfmDAV4qHz/Jzbofx9EfPyqk6F2ekC8/6Agt+jz7NT/YsTtr9rosP5w9FkAlgyY/EK6BvxB6Lz+KTbP6DWQ4P+f/yW+S6jA/RY9nAFxhKD8a4kyem+QsP12iKQ/7wTc/IBE4A1iVOz8YxPhbBSMoP3dh0JLZESE/YXWvrkoiGj83Slf5JfkrP3pjioSJZDU/cW/8DkYFRT/7fnEbn6lBP14Q54f/ujo/AtgsdR5aPz/OylZCSidOP9TcbkvGEUo/B2CHJjDaPj+mBA97lvg1P2zHUCAilzs//og9BvDSQD++x1uSji0yP2UyRiHwAys/MNIGpdnpKD+Jlvznf9w2P42kGzMP5jM/HLU5GOLPOT+ILHpwg5owP+Kq+MVm1yE/k3WYrbKnFD+6kk65fpMcPxHUuZVr/CA/VauqDnArIz8XsYS2BbUmP1/g6STUukA/rAU1eCi0Sj88IstT3fU3P47aS2gAHDM/eX6j6CibKD+35il1M0YyP2+Q1PJa8TY/O+pSRCCkNz+2NsOxx+wnP77vtcYseCg/J6QhBbIaQT8S7GgzSgdSP+ZhuRdEs1Q/k7HisNHvSj98QOd275E0P2/E3DyNeS0/oPDspw4cJj/SibgXqNknP4OVWOcB/hk/oCoaHvxCFz8hfO3CBnk0Pxwf9pMANjY/I8A6+TpxND98eS+vBic+P0cnm7wMHkQ/0bQWaUW1Uj+jNHYSnVhWP5+OaDi8uVc/AVyKGwnTTz9pcRRm7K81P9HHpuD2jzM/w5BwsbcxIj+mnSaFNrUpP3wd6C5qvC4/lJ7u3m/OIT+SsL7orpckPwCgzs5TBB4/ruvDhiFiHD/f0WIdeIEqP+2dSgY5Ai4/PUjoK13tLD9na5ox2BI0P1vdCeAWtz8/myl4hK4rQT8Mqe5TFps4Pzvw5A0kLlI/wLpv5HxeUj8/QFasmMtLPzRptevrizg/nE+ABwyHOT/km1w+SeVAP/0L5mm9Z0g/DDhb39UxTj+tmUHqRr5BPxDnBGP8gSU/R1EutdlXKD+O+Unq1CwhP6IMXToecik/d42BgkCzLT+i44s9DwosP7oPcAWOpyo/h5evROufKj+4x4fdjb0fP3e8I9ibuRY/QmYLGAhoGD948MFh9ioYP6TYOZH/rx0/BQuQuybtGz8AuTO+yP0bP/EPxpgwnCY/MoiGe4S2MT8oFzmdhcg1PzXK4qlHPTc/mCIbc5ssIT9cz6M6TLUQP3dh4gfHFxQ/skvf8lL9Hj8fGymp7lMYP/SMcXbMpAs/gIf8r28CEj+TEApk+TAVP1ZwCT8tzCE/8veWI7/iKj+kN0a/WzIfP46qSoxMmxk/SVK+o9dDIT8ONn+Ma+4lPy4/L5RdcR4/WknRiRirFD+t5EjKjKYeP9Op0UmqFRE/nGpCWklzCD+TMjLNoTAEP+N/BWzL7xM/ymfBbNMTHT/qdImEliYkP1QrPXUVnB4/O9Y4NLuADj8GcfrQ8S/6Pjn7nXVrV/k+fTnoMpqvAD/o1xNn5+71PkTvtikinf0+mAONzr8DGT/s+3w0T7ckP5WbjwfUgSI/FljxX/N+ID9wrVkkvp0UPzRmAvNBagc/IfuiGr8RED9ox0fSe10bP/TnMwRUdic/EP2P4LnYJj8eH9yDuwcqP6khJtPIliE/iHfZ7iAiHD++/mHOyvYWPwQa4+sJAhY/VNdltjm0BT+p5d7zqOwLP4SmakKZw/4+duK0c+ZKCz/UPG6AefoNP+tJhnPf4xI/+isyarjMFz+z86yvzxMfP+Rw1XwI/Cg/CB21mQnOJj8JgdLzODQaPxng8hzQPRc/QD4/wp9bEz8OeUnUmzUNP+hjOZwGARg/PwyQEaRGHz/83mahmH0SP1s/dPjH/v4+JBlIBZzqCD8uDwsnEG8RP79qXQ+WrQY/5zhQrBxGHT9WXJ1YGjkgPyV5k9K8eBc/iZ5ueUVvEj+Ebr3SJPYbP4ypWIMiACY/DvspRMB3JD/vP3Nm4z4dPxUF1avHgxY/XOTi0eZNGD8ZsnIyRIYYP2TmH49RQBM/NKOVFM6OEj/ICbLWuWoRPw5xGPddEAE/EYLCXmcoBT/+cqciJ0wRP8coxfggvQs/KCTKw2zVCj/SRQpA0PgRP0eYUMx0NxI/Ot11HtYwET+QtGgBdnUUP/1u5kcDHRg/OShReQnmDD+RCh+uKrcVP9rOiXTLkxU/h7EtHOzwDD/+92DS5dsDPxy9Yxrmkwg/3+v/l35QET8sxGOqtMkNP0s01/u54Ac/saqnWwWX/T4DzimUpbkHP/ybAJ6EphU/g09yEp+oFj9WHlHrFVsKP4o4ZOBrwAc/BKtM+0nECz8N494nsHIWP1GqZtignCM/wdBsLQzJFj+3xxfJJ0j5PrPKfTkS6+Y+HBuedIyw/D7RqtaMHj8JP+loDerqmhM/FE35eagvEj/Iw9ecpJARP2xcOPk+8hU/c0kNR7eiEz8nsObYKj8FP/KooAh/KBI/NQwFeq/LIj+cTPRAz+AdPxYrg1MuuCE/9jbTQDDFET90tgPFSVIRPwAKOM9lkhU/igRuXQf2Fj/5pYNfayooPyBjXHijkhQ/+0yjRmgQJj8EF0h/m3AbP4Bi/he8OBQ/uONOuCibFD817HSeVSIOP1ClC2US6Rk/Ns0cIEgoJT9UBG2KhRkqP0CCb9BsECI/Gr9YYXrdGD9zW/Cymo4UPxWXYi+QGRc/CUwMWHehIT/LYgukrfYtP+vCdBw1WyQ/ALX2KbhPEz84hTognb8QP/LKxKV4UxA/jFbDcysZED+yFtj8Mz8PPzToLRzF4CA/P2sRYEQILT+0lxCimoUwPw2Ysm25MyA/YKn17yw/FD82RPLHvk8PP3gv1DdskBk/r8qAwcDnID+11aOuqoIfP6ZRM429jQ0/KIDsGMwADT/vj5Jr/jkYPwVcpohdShg/BP3IJpTLGD+GF7odNwwWP1XHd1l/XiI/d8AGiicZMT/6crGmM985P4j4XoMMMDE/zos/D3lFDT++JeNTPWQRP0mmjkZ3lhw/yjpB2XhsGD+vylPXqH0gP1Deq/s9Vhg/cFNDoTNvJj+3jc/yD7YzPw3e+10T+zE/B1cI9yfnIz+CWi3OnHMfPwPaIViQ5CY/P3m0XGwiMD/Ujw0AK2omP2UwFjE9cyw/Aqb1MbLpFT8oobquRX8WP3n2fTHwTB8/ybzm9m8iGj/Q3gc1224RP3wz7GZdHwo/QBkTA3p2Fz/JSrceNkIkP788zoPYByY/dgf69nAMIj+4Ar6KZwQaPx0BbE9uGB0/8ekGt4RiHT/2+sUz2NEbP7UlLD5RXxM/lYph/kTVEz/AXeviWcksP7Hcq03yzDI/5JO/t4EIKD+m0HdDV+kXP7p6abykyQk/ZuDaRKAzEj9TNCZMNXUbP6BIfnjvsBw/HmDGPzaJEz+Sr3GiJyUPP2P6aYgQwxU/xXZbYpSvFz9V96/ADnoRPz4MIG2qUg4/3UPl3fp4Fz9UXqWX/SElP5pJ/aoSejE/8Z6RyPjJKD/MiFgRn+YiP6IUWwujihI/NOMOeUD5GT+Kkau9GvsZP0BIhfCycQw/KFYzuoepDD/YPAGva1YCP3Iz9SgK7Q4/57ETkDVZID+iWG8sQTQhP/KotCVoXxQ/RLpwa87CAj8012fxawcCPzb2X2LNtQA/s6N4KSql/j7N9j91vkcDP5HeA/BroBQ/i6gQ2T0jHD+JndJTexQTP3ppx5EyDg8/l1bKRr1QBj+GUBXjF/sQP8EzwWS7zBw/H9XyLemxEj86NCFay5MDP3LaBtzlCPk+GmgtY7zO/D5kkQkK09YHPw4ZWxwUAAs/nQRkUCWIDj+aOKAN9OTzPvpYLXVe+vM+ym3bu8vUAT/7UrxyljIOP6QYxG3orwA/OxB8MZ8J+T5+s0p/yMv4PhUfqvXSgPY+OceG6FezAT9mGoQ6Asn7PlWPLaDURP4+pYTFjkWZAj90hMZwCt8JP0It9zRNjgQ/rmLnkCJLAT+BbhYO5RL6PnEFomwgJAY/4tRpNtpbFT9nwib0I5AbP2da9/rq7xs/SCuwDSsRDD9tCEjsN38CP+4uXlNBYws/jt2Lo6u6Dj+z3B0gakMCP85P1GPEX/w+uq4U3tHnAD9Fqq4JiU8BP5Avwykz8P8+wRhRO6hv/j41PI9rc/n1PrfQO1sN/v4+/GW3etthAD/aCfP+0OsBP4LsUCVLAvs+ssSaCGkI+j4vkrL1EMr/PsTEaxZfOfU+3XP64UIT8T6/sF4DVkj4Ps6xgeCMIfg+fbKCded/9D5KU0s2mK79PudnMdCPlAA/EMNS8yLA/z5dWOv/Tnb0PiEJ+iO6TgA/aCHiTezYAT+oCvSxvVb2Ptb9v0JPJeU+egzacXEO8j5PTpUq2LwBPz9xdmvtoxI/YXtfwz9gDD+P3vmVq4z3PnCWVmmcvuE+e5m3t9m67T53VFT2pH/4Pt2VTATGxQE/gKeSITD37D5TCeOD/+jqPhfeUZ1eygk/t822w4pBDT8uaFg/kxvwPksshTYqiAA/Db2IVM/d+z74AGOy1sLsPjbNdq7lRPY+0qC/WXU2AT9xW63ao0YMP51NtftWDwI/gMLozOmZ9j7IOCbjXeUGPy0Owwwycvc+US8Cb1wL7z7yypghAUECP5G81Zo7mgo/JMLdKAJaAz+cJvFuIcv9Pj2v9cl/lwM/S9RH9BUT8D6Lde/nKHn5PkSUCeWTGAg/AGqOXSF0BT/RttfGgsv7PunXbgfHJvQ+Q/y0DEog7z4K1PGIp//rPvJTYEhbXfA+Gs/TvLF/BD/NLbqfX4MRP6watzSUzhU/aeSgKTyDEz880sIASRcOP069X2do6wg/Tbl3/W3MBz9hp312LIwPP+H2rt/P2g4/9OUwfglOCj+wBMrJjeX7PqSGIfrb+PI++osjMb+u+z4shTB2IfMCP7QWyfiZggQ/zdBK+eFVAD8/vY7gui8BPxqiEg0NfwY/DudrscS/BD+W3umv64r1PrigcGEx9vc+fPZ1S5VG8T7S8cvQFJP3PoxwcX9NAP0+Oa4Ji3Ew7z5xzDR35OD0PgS/MkiUTQE/RKaxul59Cj9wAECMk3wQP15qhORtTAU/I6qvBNUUAD+k3xxZGTkEPxUy7QiWpA0/iIOzXQH4CD/SH2J4Ug8BP0wsFA1qrwE/+WdM2CCnAj+WqUu7ixYPP7pMmZakUxI/OkMYBJaRBz+CJOcMfuUHP4lIO3uRVQk/0scUJdxlED+tpfUNp14QP6/uYrQrLQ4/zqIgMrngBz8APPBPdM8LPyslXlaSnwA/VuoKLDkTBD+j6wtttYUAP7XWcTUahQE/v00zRivDDj8/4fRqVFkDP7/OzkSHJvA+8L7ADQ3cCj+NA3L+2s0FP6mIAo7h8Ac/BGEMioVNFD+1juNmcJwUP+5QvKdg2RE/BPa5t8E+/D4VOogsft0EP3rIJOAazQ8/NZGsSHvDED/fo58wwNgBP2aCJlnrmQA/OhQKCdD1AT/OfwgBbgf5PtcHi+ODDf0++b5Wj+ro9D5ymJfT/fMDP5eB8MTV9xA/t/P5CLKxFT9OE+VWWiwXPzRxVpCokgQ/mCViXtRLAz/2glRLmc8OP1zWkiWo2hQ/FCzJFIRHFj+gGyb8CtgHPx7UdlreDgE/XXPHN5eO/D4XiotzioP7Ph/E3UWlYf4+DmpghQXcAj88l0ZOJBoEP4qknHlY8/w+oIlHsbOVAj8fzSsVrDIDPxKWzQhODhQ/ZlmorNkeIj9SIBtDUeAoP7ywWIIQvCE/KnOS3grrEz8fipVzrrIPP55AdUFYeBA/XH57lcojEz+LwTosbZoSPw9FGiXpJQo/oR+uqME4CD8oeV9+KlwJP77fOujbGQY/kwRDvwaAAj+wuVNmcdD7PtMJXAidywc/5H2M6KsUFT/q9sHzsZgDP0Bu3nXYZvQ+Q8NBeGH/9D6wc/sfECsBPw3rMhrhNAE/lsJ9xhYeCT9Bf9Hon3oRP/qEGQ41ZRA/W7n7hvHwAT9GYWujknoCP+8g60nPpQ0/xWMjGzC6Bz/TLzRndsP4PjJwCjk3Bgc/O0Bnge8aIT9lEdMmaMUkP8jE50/WEic/zv839kJiHD+L0YEmRU4UP5nR2wps4BQ/zNr/5obGET9swj1j2HYUP6rm/vunDw4/pKbOLUGWDz9zS2n02VkiP66bA/YHzxs/pl/RKzG7Fz/1hO1I1JwQP9hnq+ujYAk/2eNVPvJ1Cj8B0iWlGT0SPzSHPUtn7wg/TbrwJaRLAT9Ir7vf1aAJP0/S35XXvwA/UXzK5vvVAz9SjNV+f5QLP7IWj29W7gM/Mp5ai9Uq+D60/EjsAZDtPtVHylwZX/o++2dA9ehVAz9CbX6z/zwCP4YhlMKSg/s+uP7fI59HDz/W7FiE4ZAIPwaGMg0/3gg/yosQIbUxBz8wUYZanW8JP7YasqIQngg/75TxSSKmCT/LCE1PNVMCP6Aprc0oVAM/89IHA0opBD8sD4v2SaIGP1rzAQ3eNAI/Vq4YCr0VAz9mFYWdX6oDPzAmDB68QBU/kHpxUZ2dID9dgtEcVB0bP4TpnqDiQRU/dO91Ib4FDj8WJJ6HyyQHP8I3m2SsRAk/Ar7WnyeX/T4w5fGwJUX/Pl/zfdLHGPs+pfw/e094BD+203FpJZ8LPwEDvWH6YAQ/LCBABSrtAz9C6ggMiEb/PuDWDIhXjgk/jDi+ROHBEz/ci2lroMgMP/XmfoDSzwY/ePefJYz4+T5osDnHVEwQP+rhxMPYBCA/i2x9ImLGIT/+FdjXOs0bP8AmRgO7+Bc/2j8noz8sHT/xgPbSt1sYP+adpsBTuxU/QoLDpaipED9KeMVUCGoEP4hZADnzWQg/CSs0QlHnFD9MFDqAClIgP0a3ANoDfRE/HbSkKz6pDT+TXvhyvJ8gP4/vYO0dmCA/IDZMPq7RJj9ar7uRASohP1HdQrcQQh0/f/jWFocvKD+BrTaabQcqP38D6HvYkiU/oK/f2leOFj8X7r8dxHAbP74B/ZmRbTM/FRETrq4pQT/yrfmGspFJP7j3SwQ/vzQ/iyNpSW+OKD9SHjpuv30qP8JXEn0Y6CY/aZFIk0i3Mz+L5Q6fIB4yP7dRPcHCIDU/0XTGNQjxPz9y5IItuYw2P547UWAv0zQ/GVIrsdg8LD/E6HNxhI8hP4nHwYi1qTY/AGBvJ3G/Nj/PMZedWbw0P/99Po0sfSQ/Nxj3Dz7EKz9ZyF4QC/o6P5IJHHMKNTM/vFm7AwOYJj+Rm1z9M2chPwCS/HeZNiM/JF1fbU7xKz8opVKeSgIkP1Vs0YJBpSg/fFskw/ePID/ABQpX+mkrP4NipZAfnjY/p5Z5Lf4vNj94i1JOEG4zP5vhuBQ4Ax8/7MsLl1BhFz/DZ8Uu7mQePyLAMMq4uyY/Zx+Kvnu4LT/Loct0Am8fP2/lebeqPxE/NuiYcRovHj/a0KmTOqwSP593g7XNExE/GWBvu4acET/1RhgBQRQgPzocwMbS4iU/5BakqOufID9gNJUDdo4WP4MxJV1N/wA/cHOFuw789z7Sny4kFsgGPxDwoq/b6w4/GMTIDTb7FT9hAnJTS74KPzCJrbSa+hU/LLnCV7DOFz/SPQYrsiYRP29iThqnqRc/FksizAHBDz/5nB1/WOEUP/HVpIyVXhk/lK65U0sZED/kLPFqgdcHP2BLSIuLRv8+dLYbQl+lAj+R/f/Dkwb4Pqm+D1d2Wf4++NCpttR1AD+k4Sn1l1DwPrHsmVusV/0+/AsCpvQ/Bz9SukbUUmAEP0Cc6n5/hw0/jiM2Qej8+j6/a0ObdPYDP/aIO9TGzQw/CWX4HNSX/z488LPucAwFP01/As60iA4/YZrQ7nWuBD98PppmJ5ENP+zNH8YI2gg//VN0MEMsCj+o4mrMSaQFPy7mxuv+FgQ/VkumQeMv/T4moUSmzOH4Pta6RyWet/Y+ZqzpxikM+T7mEGIO2rz9PoounICxgAA/LbEhg6YXAj+xLvtp9ED8Ptm1pY5A9QM/8prUPIvTCz8hrfGI5H0VP8PjaK11JRQ/i8gUWOttET8pfRAMypEeP73UX6uVfiQ/ssGfPjmIGj/Rj/1GS68TP/Jta5+rzAE/KVb94+Jw7z6myHKqhq7yPuquJ5L0K/o+c1tAlmhF/D4pz6iXM0YBPzZtEMyLcAo/5EpBX6CIEz8F4zo2yNwTP/AExl5XugE/QI/YMtFs8j5OyhvbyUPzPtL9tXaYWuw+UZlqnF2r7D4KHH85DhDsPjHjOrtbX+w+m62KXy31+j65oMQPdBAAP+a3laP9qgY/qMeLwUWQ/D7U2JEUWkvvPmPwN7PJ3ec+9OGeHVWX6z689C1pXVHmPhl7udC1eOM+2FAJGH2w6T56NE2BrM/pPvub598PKew+u7d+T3j68z7dP7mMl8z7Pn1Pceg67f0+TF1RDlEf9z7KZjUlraLxPojrRaso4QM/lQ8IFPUtBD9yEbPBcdb3Po51sBiMj+0+hGjDP/CR8D55IBQA24jtPoqhvIeBzuc+imAyrXC+9z6QyR7/ffj+PneIvCe7Hww/BWCeg0RgAT81AzjfO+D0PqSXB2jCgec+ZJO/I5X/5j7Ex2sPUW3wPsxhac2mnAM/VffFymroAT8QdelGObT4PghhqouTx+0+VBIMSv6S7z4NMuyqu1gAP7t6aVChdfY+uReLzpkH6j6qyG/XHYTjPsyAsbga4eQ+i7cVEXXK5T4FCYENNtvxPhVCFFqw6vY+FCc3WA0H/D7Q9YuXlH0FPxAnxmLiEQI/Ydo9MS2R8T7D0NPZjbjwPqmOpt+hbPY+4ZOT6xjEAD/IPA26Vy3+Pu7eP+Ntb/w+lVeCvp85/T7ABHiabbEIPx/WQZOMKQo/OHr//sSy+T6vxYLWeJDwPofk19rM5OU+HMY9vj608z6LBMs6rJf8Pl56hJbRFfk+xCEiRHhY9z6dn1zgCmUBP9IIfI4eUfo+gHwdzPhe+z6u46wHqN/3PqHhEHd8NO8+yvJsqThO4j7+XMF66lTjPltsaSOlVOk+DA7PtM2b8D71tphZ7Z/nPiym3L+w8+Y+BfCvHCWN9D5/w2nhOhICPxIQlXB/RgQ/GsRVWwu78D5GDgyNmMHcPhqZAthDSdc+QB9pyfJk4T5QMXPV1OTiPuA/XXHRyuc+MBei1jEi8D7719/Dq6X6PngMSXzRa/s+xI4hjge79D7LFUXRKKvzPrPxSI4YOfw+1mFgK4vQDD+k2PiuT5UXPzUql0w1nxs/KmXOt/e1Fz8Sg4Y5vFUSP5BjmHQgGgM/8vOIQH1nAT80sQom/XD6PkC5hYCwJ/A+L5ELiQEn+z76vUNz3sDzPhyR7kYXmeM+sUjw6YlY8D5/aAP4n07nPmSKOlJ/y9c+Fy8knx6K5T6IIC+YyRHoPmYUzgeBpOU+LZL+jwes3T7MelxtnxjePqKbr0Jxueo+HrEk3Mb48j6gDDTymRflPr6+i/JMlOM+KQnw+nMA7D5+kLH4nZvzPrk389RjZvY+W2WFjfvD5D7teK6P/zbhPqy2fZ7N3eQ+J2zFVJwN9z7nekfrEL31Pg2TrfWUvus+0wiKi50s8j66RVqGeXryPrdpdrN1Ne4+l5BWBHAK5T4B40fNUpXiPpUf/vvh+do+V8cg28bC5j44SpyMF8DtPszqMrzgjeg+0IOL7Dnr2D4eQjYui+fhPt3zock+++o+4jPONpeC8z6+I9sBtOHyPveqicGMIuY+VDS4ohDn0z7wUy6ZJ0ncPqAaRf8BmOo+OUgaMGli5D5OxPxe8Q/ZPq0f4Lq8p90+WDyd1xqO3D6jxIT7CHDfPosRMe2GjdM+u2jcDcgxzj4NMfdS1d7SPmm5JiOat8w+p5WNch/w1z6EFCOXyJLUPo+ea2rwqdQ+YDJwepQp5D7VMQcjIwLxPvGP0w1BVu8+gvYXfzhu4j6I2Bzci7jTPrI1iD6INuA+xp8EtRaT5D7YAjRLXUziPo5WdkGyGuA+G0pQOODZ1z5K7+Cg0OXFPmYNe/h1QsY+lP/k3HLEwT4XSyN/4GrMPv1sdgC6HsQ+tmPO0ldXyz6sOTwuElPUPjNJms/MudI+/zwB2xlL1D4BCzr+QnPKPvGuM1mQj9E+TU8Tvt5/3j5MSpgf3+7bPk53dJTc1tU+J4grlpE01D5hyjWM2K3MPjPCt0lxSNs+akYgqRR72j7Vq+wArFziPlTU0qFF7tE+XQ8bUALY1T6ux46n6p7gPp1S5rIEY90+1kINMfzY0T73i7kHhebTPiCSNL2v6+A+U86IIO/H4j47s22ItBTePiiSmkf9EtE+V0qQPl8Uxz5PNuiOYUvgPqxQ4V22+eo+U9S2SKwQ7T5vCVwv2AHmPtjzg/rS8+A+yAtIBSkG6D72vFsTlvDzPnT8+tIZxvU+blevxMB08z6OR6GkHBHoPkJNt74t6PY+hojBwyLe9j7vEWW3Nb7mPjmyFNjCIeY+u8s/Nf011z5KJRp8B6XYPtOlwnuKk+A+9NWmPy7U4D6N6l+3y4HwPkOExWf7QvI+fzrTI0Jd8j5tAHbDq7XtPrJCgsAuhOw+WpBG3QfV5z5ENnnKp6vbPvjixiBdmuM+kDzGsBh55z6ZKQmkKmzUPl/avFAE3MM+PXpj2WWr0j7I94Nqa0LgPrbkRZPhLtQ+2c5F12e/xj70FTk4RyzEPowYS9TzhtY+SkXFYQG72D5pN0T1XKzbPkV9qrd6MdM+tK+zOLQxyD50gdkdbYLEPmRXZ++Docc+KKz1fjVyxj54hZiLwvbCPl8FIc5UHcU+0I2wA08Oyz5zhgtdt1PVPtwFMBY6y8I+jmmIXBt7yD7oT7X3QZXYPvXhEpmKScM+KtfvqIr5wz5mWtYehVDAPhbQwH7VYr8+UmOfiro4tD5OQvQ3sNW3PsRdkuz+nbw+ejLBr99kwD6uUZjbYCzOPvRoLYfqYcE+dJ1fIcvtvz41Ie6eDOjAPpYM4u77jMA+BLYnUsmCuD68KEt1BiC1PrjUeNN2ysY+VqQV/Kms0D6vgs3yybjBPgsCiCDOA8A+bb22cjaLsT4X77lpgtOuPs944oeuBro+B3GBOuxZrz51+bLuxDS+Pj50EtJhsLU+312YS2lOtz6tMK4+hdTGPpbgeJ4yVMo+/9XlBdnqxz4mZ/c2KGvBPsgp8RMEQMc+RFuMxg41yT5SC0xuABPDPh32Z0n/5LQ+mUXHHU35tT7dBzkPxQ7EPs60PWPbRMI+WLkL4qLgwT62D3KEOW2/PsRSe6kIG7U+fJeB84tltD7wxi6wJQW4PoZc9karDbY+qt5aiq8Irz4yoBQIG/+aPuzfhrvcTao+02AUAXJZsz4yJlmHSVe3PnCZII1Dha8+UkUJ04OFtT4U9EL4832wPqkfoefpXbc+nYy+ueq/tT4xbw5LMEqnPjq7xvD8MaE+7E9VK3fTnj7/h4dxQ3CmPsCxpelYGqM+X3KT3qgMqz64kfybBmqgPujzMrdHGac+wLsKq79qqj51g2CDRbSjPuxe7T82Y6E+bR229/9ioT5gBtrsT6qqPhzDLRo1DqM+xwrB/sryqj4h15JzCsqhPkTZAogZy7M+sltF2+0jrD7o4TZ4hHyrPmLUp8CEFa4+FntN/+cCqz6e5DEkISywPuALrsStHqg+9ygpunxGoT5BSL2j1yqfPpIablyPmqU+XcIl3BtAmz7IF7dI/Z6pPo7mLM7izZ0+6/mayqnlqT72i/AE0Z6iPlI1gESyXqM+AlYKn+20pz5CRD8+PD6hPvBQh//Ls50+52IrFCSFmz49SwjhMm6pPnSOGTxZaaU+QYLMqzPaqT4nwINJfd+nPh1QWOuWXrE+xQ4hzdAboj6uQ3LUkpehPvXaxZE/PKY+9KN2iWBcpz7WEiZ7DzOlPgWnCJv2P50+uFwrqdagoz4Wej3khUGgPlX8pz5ZR6Y+I+HD1tuzmT50FDz8VzOiPjZmo93MtZQ+sN7qsXPQmT4vFVid9NudPtJ+XhjWdKE+RGGMKVxfoD6sO2nGCpuePqZJH3vsJaI+1uS0glLFkT5SLb8E7PWbPg73C7Cl/JQ+3e1Zkj6/nz5o52B+HRiXPv+ULDHaFJo+9NfoKmzUlz7PvyRyybuZPj1XkXLALKI+eLRs5h5AoT55QAuKf16jPjpCp0AA2pY+UmHH/yogoj4hJUNFWZGWPp8EWYlvqaA+2wzc++6DmT6uxT+D4aeiPkcwD1VWTaE+BvNF9XLbqD7tyzJn8COoPvD5lybNMpY+ELPrLNpCoj6YOxykDmCZPlgOp2Sh+qY+UxS+ufuynj5EeR5IbGSdPlExCbfrqJM+lhutHRAYoT5GRpJxd7acPpR+D70ne6E+nXX9IqqBoT7YcZhqKwGYPvsvedXapqA+cHRrqQ43nD4HqJ6Sfp+rPooxwrBgPZY+7U4JcAWilz4n8851lxiWPlMbzl3FxKM+A6ZlpDPloj5ueUZx0SafPqp7pTNWk6A+/K4SUuvtnz7hbokXEiahPpVvZtwXkpo+GsVgQC19mz4A6K9fYbaOPicLqj1RYJ4+MKcxpZ1KmT5YsICbaKqjPpOlV+B2GZM+FV8F4HuRmz6JNXAEGA6cPh+jnGz8BKQ+RVtGrytMmj4uD673KSmSPoh5e2rxZZ0+vCucJjVmlj6AR86OaNCjPqC8DUO/C6c+eLQfkkDwpT5ZFRY38DmYPnCgvVrOy6g+DlCTB43Qoz7mKDx0EMegPnm2k4854Z0+9pJoZKUVnT5MuIl7V4KgPukPx30raKM+U5xDlSs9pz53gtnHFLWZPs1/Y7aFg54+rpnJZ5jCmj7FdUezSX+hPj4RSL5scp8+vdqsvNljnT6xFk4zRNeaPl4n/PAT36A+VAeSOETcpj6qYIA6BmKYPnNPMPG4VJ8+QgT9aWHmmD5WWTlGNr6iPtU6eiZMHJo+8ubtoukknj6lDdnDxjCbPs1DnBrZ4Zw+OaURC6Dinj7izquh0r2XPuJZjNHSMZ0+vsCo0N/Gkj6Mf6ihT5ybPthK7xoHfZE+F58JDmMMlz5wEg78wuuUPqVi/kuIGZg+RJkCagTelj4UO9L64VedPotdf4UCM5M+xgCnIBT6mD6BVOcC/rybPr3hrbknEpw+2/+rbIcLoT6n3aTpw1qSPqDwqS64bp0+8mQ1/5mcjz7SHen7Zw2ePv+G3ifgspk+bfrWDMKElT5chS+TzHeVPmgOIa5VkZk+yg2V9G7OmT7XRfJd3IWSPmUlI4rctJw+kuAqCty0iz4uLnKx+OOIPqdhvNry1Ik+Wuy/RXl9nD4boDaOIYSXPncsgOMcO5w+Np/ajpYbkj5o336w6mmVPnnfYXSNH50+1MhUkWDElD66X8Vyzq2UPqu5xS/Ob4o+BToRp6GfkT6GHiYsbYmLPixpyWJutpk+GEttX+eJjT58owuWMgmXPtYgDOENAJU+lZAqSJq+mD4xAVVqEPOYPjWd2XklmpE+jGug6TK4mD4nXdfJs46WPsoufLhisps+edIjDqqZhz4+s31aWjuWPkDicROD9Is+JuM4tLSslz4QYDuJCo+gPo6tC70A/aA+WuPREQiMlD45HJ5hx9CUPqK6e4jIzJg+WRefL1q3lT6KJe0mxMCiPmivw1Azioc+Nf4VEYYrlz5lopOa+BeYPjelLHSJWJ0+cssyTnLWlj7xnHBR0B+cPm0nFyKiS5U+cKIWvCopmz4IoxsII56iPgeqDiUIpZQ+S02m19Vakj4GfH0C2VSMPl44clrVfJU+11Yhkkuikj4yYE0HbymdPlp5NjQCpZI+FobnNNPXmT70x0jZnPSWPvYLWykiXpw+5PHX8P6ynj77/AGu/X6RPk+2nSXjypY+uDTm//GghD5EXY8q/A2TPmScxnBQ54k+RcGILuSgkT4CxncXbmGUPlujBlaQ65Y+MbeJpkxVmD4pPozpD6uWPtsPf12ZcJY+cywnz9ZamD7WIbXYoGKbPgaFGCltfI8+oA4NecF8lT6m63t+qrWFPpKC5mWsEps+mokp2m1Slz5uNemwdSGhPlm6JANsZZo+HStIuieemT6VPrkuaQagPosaCORPIJQ+OIA3xQOtlz7Cd0JHYzeSPvggdhA1j5Q+sX68LXBWhT70Z0M7J6WcPhAacr43BJo+a8biiaYYmz4N8Hmq3VyVPvj/FLiTr5s+GeRJImormj7FiWU4zeiSPmGxHMCdyZY+kz3QsnclkD5oRNMd3OmTPnnYcb0qHpA+8bbOlytBnz71Ikt8t8yLPqjgf6wUzpQ+kqUxAyssmT7Y/9QkUbqhPvqctwQLGZ4+jVOHaNdnmD796IzKSUeVPnsN721OUJA+KafxrYYIoT6fZu8xtbqMPruFRGEApZM+ySFRdfsEkT58HvhTxPyePk0wjrzLL5U+8FkGgdhKoj7b7jCfXI2cPvpjIPaq0Jo+nWFbPxj7nD6juPbTj4GTPh+zVuQirpU+vvNa21ZhhD5nEOIBPByRPhW964BqmYw+lZI1/lfVnT4tnOqziI6NPhnPkek4W5M+GD7VmQ74mD7lJFODGjaaPpbuQtI6DJM+yoqAciyxkz5l/Wp2sAiaPu2UuX02RYg+mIOwcEQPlT4wfkUKCcqSPu1FWoygepo+jDsry/6kkT5U/69n7I+UPqtiv7elhpY+2CO8ct/tkz6WhzrGCFaaPj/BZ23Xf5M+o1e1Re1EmD49pYXvGfOTPo3wVYg8kpw+DKHhlJ/PiT57XFFfVhqcPhlpP2c+QZE+yduI8oQ4nD7okanK9vKWPjTadKuywZY+WgBgdhMEnT7YGsBehXCSPsfA/WsCRZ4+fqWXpuz4lD6U7poH2jCaPuAh88ram3g+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]]></presetChunkData>
+            </component>
+          </slot>
+        </effectsRack>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+        <audioClip clipAutoCrossfade="true" crossFadeHeadClipID="-1" crossFadeTailClipID="-1" endPoint="218516" fileID="2" hue="-1" id="0" lockedInTime="false" looped="false" name="foley 48000 1" offline="false" select="true" sourceInPoint="1330206" sourceOutPoint="1360933" startPoint="187789" zOrder="6">
+          <component componentGuid="4146d465-bcdb-404e-b32d-ca5ac5e6fe83" componentID="Audition.Fader" id="clipGain" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="ec38a6c7-48e2-4886-aa00-7d3b82e6c125" componentID="Audition.Mute" id="clipMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="43aafef4-85ff-42b8-9993-be4b62881541" componentID="Audition.StereoPanner" id="clipPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <fadeIn crossFadeLinkType="linkedAsymmetric" endPoint="0" shape="19" startPoint="0" type="log"/>
+          <fadeOut crossFadeLinkType="linkedAsymmetric" endPoint="30727" shape="19" startPoint="30727" type="log"/>
+          <clipStretch adaptiveWindowSize="37" pitchAdjustment="0" preserveFormants="true" stretchMode="realtime" stretchQuality="high" stretchRatio="1.7403149071137289372046552671235986053943634033203125" stretchType="solo" transientSensitivity="40"/>
+          <editParameter parameterIndex="0" slotIndex="4294967280"/>
+          <editParameter parameterIndex="0" slotIndex="4294967281"/>
+          <channelMap>
+            <channel index="0" sourceIndex="0"/>
+          </channelMap>
+        </audioClip>
+      </audioTrack>
+      <audioTrack automationLaneOpenState="false" id="10006" index="6" select="false" visible="true">
+        <trackParameters trackHeight="160" trackHue="92" trackMinimized="false">
+          <name>Track 6</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="stereo" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="false">
+          <trackOutput outputID="10000" type="trackID"/>
+          <trackInput inputID="1"/>
+          <component componentGuid="fd06a0cb-0e66-4d19-b85b-586c85e903be" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="07ba11b3-b983-494c-9867-8817c1737930" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="92ff5d95-406c-4f8f-8f71-72c44ed6a6b7" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="6e2c0701-221b-4187-86b4-57af6810dc77" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+      </audioTrack>
+      <masterTrack automationLaneOpenState="false" id="10000" index="7" select="false" visible="true">
+        <trackParameters trackHeight="160" trackHue="-1" trackMinimized="false">
+          <name>Mix</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="stereo" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="true">
+          <trackOutput outputID="1" type="hardwareOutput"/>
+          <trackInput inputID="-1"/>
+          <component componentGuid="cb05cac2-90ed-4403-b504-1a5201d58e7a" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="1"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="2a6f9bd8-aff6-41e4-882d-04e97040763e" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="7bf119e8-14ca-46ff-98d4-870fa4424ac7" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="8701714c-8979-40f0-bffa-c83994fa8257" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+      </masterTrack>
+    </tracks>
+    <sessionState ctiPosition="269096" smpteStart="0">
+      <selectionState selectionDuration="0" selectionStart="269096"/>
+      <viewState horizontalViewDuration="156576" horizontalViewStart="266220" trackControlsWidth="158" verticalScrollOffset="0"/>
+      <timeFormatState beatsPerBar="4" beatsPerMinute="120" customFrameRate="12" linkToDefaultTimeSettings="true" noteLength="4" subdivisions="16" timeCodeDropFrame="false" timeCodeFrameRate="30" timeCodeNTSC="false" timeFormat="timeFormatDecimal"/>
+      <mixingOptionState defaultPanModeLogarithmic="false" panPower="-3" playOverlappingClips="false"/>
+    </sessionState>
+    <xmpMetadata><![CDATA[<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 10.0-c000 26.GD08.e7d7983, 2026/08/19-10:27:12        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+            xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+            xmlns:xmpDM="http://ns.adobe.com/xmp/1.0/DynamicMedia/">
+         <xmp:CreatorTool>Adobe Audition 27.0 (Windows)</xmp:CreatorTool>
+         <xmp:CreateDate>2026-12-14T16:45:03-05:00</xmp:CreateDate>
+         <xmp:MetadataDate>2026-12-14T18:10:42-05:00</xmp:MetadataDate>
+         <xmp:ModifyDate>2026-12-14T18:10:42-05:00</xmp:ModifyDate>
+         <xmpMM:InstanceID>xmp.iid:38ed0b98-6298-5f49-9d79-007108adb3a5</xmpMM:InstanceID>
+         <xmpMM:DocumentID>xmp.did:316f9257-2c8b-e144-96aa-a2a203ed4360</xmpMM:DocumentID>
+         <xmpMM:OriginalDocumentID>xmp.did:316f9257-2c8b-e144-96aa-a2a203ed4360</xmpMM:OriginalDocumentID>
+         <xmpMM:History>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:316f9257-2c8b-e144-96aa-a2a203ed4360</stEvt:instanceID>
+                  <stEvt:when>2026-12-14T16:45:03-05:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Audition 27.0 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/metadata</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:a3f6e116-dcb3-424f-b4d0-039599e2c303</stEvt:instanceID>
+                  <stEvt:when>2026-12-14T18:10:42-05:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Audition 27.0 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/metadata</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:38ed0b98-6298-5f49-9d79-007108adb3a5</stEvt:instanceID>
+                  <stEvt:when>2026-12-14T18:10:42-05:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Audition 27.0 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpMM:History>
+         <dc:format>application/xml</dc:format>
+         <xmpDM:Tracks>
+            <rdf:Bag>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpDM:trackName>CuePoint Markers</xmpDM:trackName>
+                  <xmpDM:trackType>Cue</xmpDM:trackType>
+                  <xmpDM:frameRate>f48000</xmpDM:frameRate>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpDM:trackName>Subclip Markers</xmpDM:trackName>
+                  <xmpDM:trackType>InOut</xmpDM:trackType>
+                  <xmpDM:frameRate>f48000</xmpDM:frameRate>
+               </rdf:li>
+            </rdf:Bag>
+         </xmpDM:Tracks>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                           
+<?xpacket end="w"?>]]></xmpMetadata>
+    <clipGroups/>
+    <metronome enabled="false" pattern="downBeat subdivision subdivision subdivision " soundSet="sticks">
+      <metronomeTrack automationLaneOpenState="false" id="40000" index="0" select="false" visible="false">
+        <trackParameters trackHeight="77" trackHue="-1" trackMinimized="false">
+          <name>Metronome</name>
+        </trackParameters>
+        <trackAudioParameters audioChannelType="mono" automationMode="1" monitoring="false" recordArmed="false" solo="false" soloSafe="true">
+          <trackOutput outputID="10000" type="trackID"/>
+          <trackInput inputID="-1"/>
+          <component componentGuid="53ab1633-d9fe-4d7b-8e1e-56483be2966e" componentID="Audition.Fader" id="trackFader" name="volume" powered="true">
+            <parameter index="0" name="volume" parameterValue="0.50118720531463623046875"/>
+            <parameter index="1" name="static gain" parameterValue="1"/>
+          </component>
+          <component componentGuid="5d283557-5443-4b71-958c-17b2dc29b8dd" componentID="Audition.Mute" id="trackMute" name="Mute" powered="true">
+            <parameter index="0" parameterValue="0"/>
+            <parameter index="1" name="mute" parameterValue="0"/>
+          </component>
+          <component componentGuid="6733e4ee-9171-446b-a9af-0fafbf187b08" componentID="Audition.StereoPanner" id="trackPan" name="StereoPanner" powered="true">
+            <parameter index="0" name="Pan" parameterValue="0"/>
+          </component>
+          <component componentGuid="5b9c9fb5-24d0-4e4d-974a-8aba31b693ea" componentID="Audition.EQ" id="trackEQ" name="EQ" powered="false">
+            <parameter index="0" name="Low Shelf Frequency" parameterValue="0.000834028352983295917510986328125"/>
+            <parameter index="1" name="Low Shelf Gain" parameterValue="0.5"/>
+            <parameter index="2" name="High Shelf Frequency" parameterValue="0.74979150295257568359375"/>
+            <parameter index="3" name="High Shelf Gain" parameterValue="0.5"/>
+            <parameter index="4" name="EQ Band 1 Center Frequency" parameterValue="0.00125104258768260478973388671875"/>
+            <parameter index="5" name="EQ Band 1 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="6" name="EQ Band 1 Gain" parameterValue="0.5"/>
+            <parameter index="7" name="EQ Band 1 Enable" parameterValue="1"/>
+            <parameter index="8" name="EQ Band 2 Center Frequency" parameterValue="0.0075062550604343414306640625"/>
+            <parameter index="9" name="EQ Band 2 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="10" name="EQ Band 2 Gain" parameterValue="0.5"/>
+            <parameter index="11" name="EQ Band 2 Enable" parameterValue="1"/>
+            <parameter index="12" name="EQ Band 3 Center Frequency" parameterValue="0.0325271077454090118408203125"/>
+            <parameter index="13" name="EQ Band 3 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="14" name="EQ Band 3 Gain" parameterValue="0.5"/>
+            <parameter index="15" name="EQ Band 3 Enable" parameterValue="1"/>
+            <parameter index="16" name="EQ Band 4 Center Frequency" parameterValue="0.13261051476001739501953125"/>
+            <parameter index="17" name="EQ Band 4 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="18" name="EQ Band 4 Gain" parameterValue="0.5"/>
+            <parameter index="19" name="EQ Band 4 Enable" parameterValue="1"/>
+            <parameter index="20" name="EQ Band 5 Center Frequency" parameterValue="0.532944142818450927734375"/>
+            <parameter index="21" name="EQ Band 5 Q" parameterValue="0.000199989997781813144683837890625"/>
+            <parameter index="22" name="EQ Band 5 Gain" parameterValue="0.5"/>
+            <parameter index="23" name="EQ Band 5 Enable" parameterValue="1"/>
+            <parameter index="24" name="Gain" parameterValue="0.666666686534881591796875"/>
+            <parameter index="25" name="ConstantQ" parameterValue="1"/>
+            <parameter index="26" name="Low Shelf Filter Order" parameterValue="0"/>
+            <parameter index="27" name="High Shelf Filter Order" parameterValue="0"/>
+            <parameter index="28" name="Ultra-Quiet Mode" parameterValue="0"/>
+            <parameter index="29" name="Low Shelf Enable" parameterValue="1"/>
+            <parameter index="30" name="High Shelf Enable" parameterValue="1"/>
+            <parameter index="31" name="Original Sample Rate" parameterValue="0.25"/>
+            <parameter index="32" name="EQ Band 1 Bandwidth" parameterValue="0.002499990165233612060546875"/>
+            <parameter index="33" name="EQ Band 2 Bandwidth" parameterValue="0.0099999904632568359375"/>
+            <parameter index="34" name="EQ Band 3 Bandwidth" parameterValue="0.0399999916553497314453125"/>
+            <parameter index="35" name="EQ Band 4 Bandwidth" parameterValue="0.15999998152256011962890625"/>
+            <parameter index="36" name="EQ Band 5 Bandwidth" parameterValue="0.63999998569488525390625"/>
+            <parameter index="37" name="High-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="38" name="High-Pass Cutoff Frequency" parameterValue="0"/>
+            <parameter index="39" name="High-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="40" name="Low-Pass Filter Enable" parameterValue="0"/>
+            <parameter index="41" name="Low-Pass Cutoff Frequency" parameterValue="0.833194315433502197265625"/>
+            <parameter index="42" name="Low-Pass Slope" parameterValue="0.4000000059604644775390625"/>
+            <parameter index="43" name="Bypass" parameterValue="0"/>
+            <parameter index="44" name="LowGraphRange" parameterValue="1"/>
+          </component>
+        </trackAudioParameters>
+        <editParameter parameterIndex="0" slotIndex="4294967280"/>
+      </metronomeTrack>
+    </metronome>
+    <properties>
+      <property key="EssentialSoundConfigurations">[{"Guid":"a8b40e3e-13e7-4c1f-b382-96058f1f691d","Name":"$$$/app/Presets/DefaultPresetName=(Default)","PresetData":{"ModeID":"ambience","Models":{"model_ducking":{},"model_loudness":{"DefaultLoudness":{"type":"float","value":-30},"LoudnessStandard":{"type":"std::uint32_t","value":0},"MaxLoudness":{"type":"float","value":-12},"MinLoudness":{"type":"float","value":-42}},"model_soundeffects":{"ReverbPresets":{"type":"tree::any","value":{"$$$/app/Presets/EssentialSound/ReverbPreset/LargeRoomAmbience=Large Room Ambience":{"type":"array::float","value":[0.05150749906897545,0.32432401180267334,0.2929289937019348,0.30000001192092896,0.20000000298023224,0,0.14285700023174286,0.4000000059604645,0.5,0.699999988079071,0.30000001192092896,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/OutsideAmbience=Outside Ambience":{"type":"array::float","value":[0.09170850366353989,0.04389389976859093,1,0.5,0.20000000298023224,0.800000011920929,0.18367299437522888,1,0.5,0,0.800000011920929,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/RoomAmbience=Room Ambience":{"type":"array::float","value":[0.0577889010310173,0.44944900274276733,0.49494898319244385,0.8999999761581421,0.10000000149011612,0.15000000596046448,0.08163270354270935,0.4000000059604645,0.5,0.800000011920929,0.20000000298023224,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/WindEffect=Wind Effect":{"type":"array::float","value":[0.1959799975156784,0.6896899938583374,0.6969699859619141,0.25,0.5,0.5,0.2346940040588379,0.5199999809265137,0.5,0.75,0.25,0.2512562870979309,0.03125]}}}},"model_stereowidth":{},"model_volume":{"MaxGain":{"type":"float","value":15},"MinGain":{"type":"float","value":-60}}},"Version":1},"Type":"1c19ca71-c24c-49cd-8dd5-2cc46018507a","Version":1},{"Guid":"58dc27a8-6a2a-480c-bd0c-4b45fff346a6","Name":"$$$/app/Presets/DefaultPresetName=(Default)","PresetData":{"ModeID":"dialog","Models":{"model_clarity":{"EQPresets":{"type":"tree::any","value":{"$$$/app/Presets/EssentialSound/EQPreset/BackgroundVoice=Background Voice":{"type":"array::float","value":[0.12099699676036835,0.5,0.39240506291389465,0,0.5,0.5,0.5,0.5,0.5,0.47827938199043274,0.4577268958091736,0.45778733491897583,0.47946760058403015,0.5,0]},"$$$/app/Presets/EssentialSound/EQPreset/Intercom=Intercom":{"type":"array::float","value":[0.19432899355888367,0.5,1,0,0.07149998843669891,0.07149998843669891,0.07149998843669891,0.40238627791404724,0.48571401834487915,0.5,0.5515574812889099,0.5960257649421692,0.22246670722961426,0.07149998843669891,0]},"$$$/app/Presets/EssentialSound/EQPreset/LockedInTheTrunk=Locked in the Trunk":{"type":"array::float","value":[0.12099699676036835,0.5,0.797468364238739,0,0.5,0.5,0.5,0.5,0.5,0.32846158742904663,0.15721426904201508,0.15721426904201508,0.15721426904201508,0.15721426904201508,0]},"$$$/app/Presets/EssentialSound/EQPreset/OldRadio=Old Radio":{"type":"array::float","value":[0.12099699676036835,0.5,0.797468364238739,0,0.15721426904201508,0.15721426904201508,0.15721426904201508,0.2844204008579254,0.48315632343292236,0.364984929561615,0.5285388827323914,0.4351150095462799,0.2715468406677246,0.15721426904201508,0]},"$$$/app/Presets/EssentialSound/EQPreset/OnTheTelephone=On the Telephone":{"type":"array::float","value":[0.12099699676036835,0.5,0.39240506291389465,0,0.328642874956131,0.328642874956131,0.328642874956131,0.328642874956131,0.48571401834487915,0.5307139754295349,0.5307139754295349,0.48357096314430237,0.328642874956131,0.328642874956131,0]},"$$$/app/Presets/EssentialSound/EQPreset/OutsideOfTheRoom=Outside of the Room":{"type":"array::float","value":[0.12099699676036835,0.5,0.797468364238739,0,0.4253937005996704,0.47865453362464905,0.5,0.5,0.48571401834487915,0.40073278546333313,0.25656309723854065,0.15721426904201508,0.15721426904201508,0.15721426904201508,0]},"$$$/app/Presets/EssentialSound/EQPreset/PodcastVoice=Podcast Voice":{"type":"array::float","value":[0.12099699676036835,0.5,0.39240506291389465,0,0.5,0.5,0.5,0.5178940892219543,0.507703423500061,0.5,0.5178940892219543,0.528114914894104,0.5102812647819519,0.5,0]},"$$$/app/Presets/EssentialSound/EQPreset/SubtleBoostHighTone=Subtle Boost (High Tone)":{"type":"array::float","value":[0.09655340015888214,0.5,0.29113924503326416,0,0.5,0.5,0.5,0.5,0.5,0.519334077835083,0.5464289784431458,0.5270676612854004,0.5,0.5,0]},"$$$/app/Presets/EssentialSound/EQPreset/SubtleBoostLowTone=Subtle Boost (Low Tone)":{"type":"array::float","value":[0.09655340015888214,0.5,0.29113924503326416,0,0.5,0.5,0.5,0.5,0.5,0.5135338306427002,0.5464289784431458,0.519334077835083,0.5,0.5,0]},"$$$/app/Presets/EssentialSound/EQPreset/ThatPublicRadioSound=That Public Radio Sound":{"type":"array::float","value":[0.12099699676036835,0.5,0.797468364238739,0,0.15721426904201508,0.15721426904201508,0.15721426904201508,0.3633434474468231,0.4946831166744232,0.5,0.5,0.5,0.5,0.5,0]},"$$$/app/Presets/EssentialSound/EQPreset/VocalPresence=Vocal Presence":{"type":"array::float","value":[0.09655340015888214,0.5,0.324894517660141,0,0.3572143018245697,0.3572143018245697,0.4642857015132904,0.47857141494750977,0.4763694703578949,0.4957035481929779,0.5592495799064636,0.5652339458465576,0.5085929036140442,0.46992480754852295,0]}}}},"model_loudness":{"DefaultLoudness":{"type":"float","value":-23},"LoudnessStandard":{"type":"std::uint32_t","value":0},"MaxLoudness":{"type":"float","value":-12},"MinLoudness":{"type":"float","value":-42}},"model_restoration":{"ReduceNoiseMaxSetting":{"type":"array::float","value":[1,0,0,0,0]},"ReduceNoiseMinSetting":{"type":"array::float","value":[0,0,0,0,0]},"ReduceReverbMaxSetting":{"type":"array::float","value":[1,0,1,0,0]},"ReduceReverbMinSetting":{"type":"array::float","value":[0,0,1,0,0]},"ReduceRumbleMaxSetting":{"type":"array::float","value":[1,0.06158357858657837,0.375,0,0,0.0008333333535119891,1,0,1,0.0390625,0.0008340898784808815,0,0.004166666883975267,0.00022554649331141263,0.004687500186264515,0.75,0.0052083334885537624,0.75,1,0.75,0.004052083473652601,0.75,0.004262916743755341,0.00022554649331141263,0.006488333456218243,0.00022554649331141263,0.006866666954010725,0.75,0.007170416414737701,0.00022554649331141263,0.01041458360850811,0.00022554649331141263,0.010900000110268593,0.75,0.011407917365431786,0.00022554649331141263,0.015606249682605267,0.00022554649331141263,0.016333334147930145,0.75,0.017094582319259644,0.00022554649331141263,0.026243748143315315,0.00022554649331141263,0.0274666678160429,0.75,0.02874666638672352,0.00022554649331141263,0.04165875166654587,0.00022554649331141263,0.04360000044107437,0.75,0.04563166946172714,0.00022554649331141263,0.06242458149790764,0.00022554649331141263,0.06533333659172058,0.75,0.06837750226259232,0.00022554649331141263,0.10497540980577469,0.00022554649331141263,0.1098666712641716,0.75,0.11498583108186722,0.00022554649331141263,0.16663584113121033,0.00022554649331141263,0.17440000176429749,0.75,0.18252624571323395,0.00022554649331141263,0.918749988079071,0.00022554649331141263,1,0.00022554649331141263,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"ReduceRumbleMinSetting":{"type":"array::float","value":[1,0.06158357858657837,0.375,0,0,0.0008333333535119891,1,0,1,0.0390625,0.0008340898784808815,0.75,0.004166666883975267,0.75,0.004687500186264515,0.75,0.0052083334885537624,0.75,1,0.75,0.918749988079071,0.6123724579811096,1,0.6123724579811096,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"ReduceSibilanceMaxSetting":{"type":"array::float","value":[0.5,0.1998399794101715,0.18367347121238708,0.260869562625885,0.5270270109176636,0,1,0,0,0,0,0.75,1,1,0.4000000059604645]},"ReduceSibilanceMinSetting":{"type":"array::float","value":[0.875,0.1998399794101715,0.18367347121238708,0.19130434095859528,0.2567567527294159,0,1,0,0,0,0,0.75,1,1,0.4000000059604645]}},"model_soundeffects":{"ReverbPresets":{"type":"tree::any","value":{"$$$/app/Presets/EssentialSound/ReverbPreset/Auditorium=Auditorium":{"type":"array::float","value":[0.013047545216977596,0.15895412862300873,1,0.8999999761581421,0,0.5200743675231934,0.41663265228271484,0.46000000834465027,0.5,0.7300000190734863,0.1599999964237213,0.7537688612937927,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/Church=Church":{"type":"array::float","value":[0.032663315534591675,0.39939939975738525,0.7979797720909119,0.25,0.5,0.5,0.2297959178686142,0.7200000286102295,0.5,0.6299999952316284,0.8799999952316284,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/LargeReflectiveRoom=Large Reflective Room":{"type":"array::float","value":[0.007444901391863823,0.09898842126131058,0.7989053726196289,0.8999999761581421,0.10000000149011612,0.40110713243484497,0.060284845530986786,0.2752297818660736,0.5,0.7300000190734863,0.3199999928474426,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/OutsideTheClub=Outside the Club":{"type":"array::float","value":[0.020615793764591217,0.05013655871152878,0.6969699859619141,0.25,0.09435578435659409,0.22242647409439087,0.1071428582072258,0.2800000011920929,0.5,0.7300000190734863,0.46000000834465027,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/SmallDryRoom=Small Dry Room":{"type":"array::float","value":[0.24623115360736847,0.6997500061988831,0.2929289937019348,0.4000000059604645,0.20000000298023224,0.4000000059604645,0.03928571566939354,0.10000000149011612,0.5,1,0.5,0.7537688612937927,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/ThickenVoice=Thicken Voice":{"type":"array::float","value":[0.1959799975156784,0.23931467533111572,0.6969699859619141,0.25,0.5,0.5399999618530273,0.020408162847161293,0.20945435762405396,0.5,1,0.3499999940395355,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/WarmRoom=Warm Room":{"type":"array::float","value":[0.02010050229728222,0.07407407462596893,0.49494948983192444,0.4000000059604645,0.7496030926704407,0.4000000059604645,0.1239795908331871,0.6700000166893005,0.5,0.8500000238418579,0.5600000023841858,0.2512562870979309,0.03125]},"$$$/app/Presets/EssentialSound/ReverbPreset/WarmVoice=Warm Voice":{"type":"array::float","value":[0.19597989320755005,0.8998998999595642,0,0.4000000059604645,0.20000000298023224,0.4000000059604645,0.10204081982374191,0.09000000357627869,0.5,1,0.30000001192092896,0.2512562870979309,0.03125]}}}},"model_volume":{"MaxGain":{"type":"float","value":15},"MinGain":{"type":"float","value":-60}}},"Version":2},"Type":"1c19ca71-c24c-49cd-8dd5-2cc46018507a","Version":1},{"Guid":"353811fa-4179-435e-8e5e-23028ba15a7a","Name":"$$$/app/Presets/DefaultPresetName=(Default)","PresetData":{"ModeID":"generic","Models":{"model_loudness":{"DefaultLoudness":{"type":"float","value":-24},"LoudnessStandard":{"type":"std::uint32_t","value":0},"MaxLoudness":{"type":"float","value":-12},"MinLoudness":{"type":"float","value":-42}},"model_volume":{"MaxGain":{"type":"float","value":15},"MinGain":{"type":"float","value":-60}}},"Version":1},"Type":"1c19ca71-c24c-49cd-8dd5-2cc46018507a","Version":1},{"Guid":"31ba96a6-5d3e-4d89-b1e1-1dbe3c055d0c","Name":"$$$/app/Presets/DefaultPresetName=(Default)","PresetData":{"ModeID":"music","Models":{"model_ducking":{},"model_duration":{},"model_loudness":{"DefaultLoudness":{"type":"float","value":-25},"LoudnessStandard":{"type":"std::uint32_t","value":0},"MaxLoudness":{"type":"float","value":-12},"MinLoudness":{"type":"float","value":-42}},"model_volume":{"MaxGain":{"type":"float","value":15},"MinGain":{"type":"float","value":-60}}},"Version":1},"Type":"1c19ca71-c24c-49cd-8dd5-2cc46018507a","Version":1},{"Guid":"cea63332-1adc-44a9-a6eb-5490f965859b","Name":"$$$/app/Presets/DefaultPresetName=(Default)","PresetData":{"ModeID":"sfx","Models":{"model_loudness":{"DefaultLoudness":{"type":"float","value":-21},"LoudnessStandard":{"type":"std::uint32_t","value":0},"MaxLoudness":{"type":"float","value":-12},"MinLoudness":{"type":"float","value":-42}},"model_pan":{},"model_soundeffects":{"ReverbPresets":{"type":"tree::any","value":{"$$$/app/Presets/EssentialSound/ReverbPreset/HeavyReverb=Heavy Reverb":{"type":"array::float","value":[0.13316600024700165,0.2992990016937256,1,0.9599999785423279,0.8500000238418579,0.5,0.5153059959411621,0.30000001192092896,0.5,0.5,0.5,0.2512562870979309,0.0625]},"$$$/app/Presets/EssentialSound/ReverbPreset/LightReverb=Light Reverb":{"type":"array::float","value":[0.0954774022102356,0.2992990016937256,0.09090910106897354,1,1,0.800000011920929,0.2244900017976761,0.6000000238418579,0.5,0.699999988079071,0.30000001192092896,0.2512562870979309,0.0625]},"$$$/app/Presets/EssentialSound/ReverbPreset/OutsideReverb=Outside Reverb":{"type":"array::float","value":[0.09170850366353989,0.04389389976859093,1,0.5,0.20000000298023224,0.800000011920929,0.18367299437522888,1,0.5,0,0.800000011920929,0.2512562870979309,0.0625]},"$$$/app/Presets/EssentialSound/ReverbPreset/RoomReverb=Room Reverb":{"type":"array::float","value":[0.0577889010310173,0.44944900274276733,0.49494898319244385,0.8999999761581421,0.10000000149011612,0.15000000596046448,0.08163270354270935,0.4000000059604645,0.5,0.800000011920929,0.20000000298023224,0.2512562870979309,0.0625]}}}},"model_volume":{"MaxGain":{"type":"float","value":15},"MinGain":{"type":"float","value":-60}}},"Version":1},"Type":"1c19ca71-c24c-49cd-8dd5-2cc46018507a","Version":1}]</property>
+    </properties>
+  </session>
+
+  <files>
+    <file absolutePath="E:\vanier\motion-graphics-2026\logo-animation\logo-animation\Imported Files\logo-animation-no-sound.mp4" id="0" mediaHandler="ImporterHost" relativePath="Imported Files/logo-animation-no-sound.mp4"/>
+    <file absolutePath="E:\vanier\motion-graphics-2026\logo-animation\logo-animation\Conformed Files\finger 48000 1.wav" id="1" mediaHandler="AmioWav" relativePath="Conformed Files/finger 48000 1.wav"/>
+    <file absolutePath="E:\vanier\motion-graphics-2026\logo-animation\logo-animation\Conformed Files\foley 48000 1.wav" id="2" mediaHandler="AmioWav" relativePath="Conformed Files/foley 48000 1.wav"/>
+    <file absolutePath="E:\vanier\motion-graphics-2026\logo-animation\logo-animation\Conformed Files\universfield-swoosh-028-487856 48000 1.wav" id="3" mediaHandler="AmioWav" relativePath="Conformed Files/universfield-swoosh-028-487856 48000 1.wav"/>
+  </files>
+
+  <audioDevice inputID="22222222-2222-2222-2222-22222222" outputID="09B9ECD0-8FEE-4A00-B5F2-12B4A60641B2">
+    <inputPort id="1" name="Default Stereo Input"/>
+    <inputPort id="2" name="[01M] System Default - Headset Microphone (CORSAIR VIRTUOSO Wireless Gaming Headset) 1"/>
+    <inputPort id="3" name="[01S] System Default - Headset Microphone (CORSAIR VIRTUOSO Wireless Gaming Headset) 1"/>
+    <outputPort id="1" name="Default Output"/>
+    <outputPort id="2" name="[01M] Headset Earphone (CORSAIR VIRTUOSO Wireless Gaming Headset) 1"/>
+    <outputPort id="3" name="[02M] Headset Earphone (CORSAIR VIRTUOSO Wireless Gaming Headset) 2"/>
+    <outputPort id="4" name="Default Stereo Output"/>
+    <outputPort id="5" name="[01S] Headset Earphone (CORSAIR VIRTUOSO Wireless Gaming Headset) 1"/>
+    <outputPort id="6" name="Default Surround Output"/>
+  </audioDevice>
+
+</sesx>

@@ -1,0 +1,53 @@
+Report created: 
+	12/11/2026	6:14:30 PM
+
+Project name: frog-attack-LIA.aep
+
+Source files collected to: 
+	E:\vanier\motion-graphics-2026\project-3_animated_story\frog-attack-LIA folder
+
+Source files collected: All
+
+Collected comps:  
+	MG1-LIA
+	back wing/fly.ai Comp 1
+	fly-slap 2
+	frog 2
+	fly-slap
+	frog eye closing
+	front wing/fly.ai Comp 1
+	mg1-lia-frog-atck
+	the slap!
+	TheFinalSlap
+	TheSlapNoBreak
+	
+Number of collected files:  9
+
+Size of collected files:  82.2 MB
+
+Collected source files: 
+	E:\vanier\motion-graphics-2026\monogram.svg
+	E:\vanier\motion-graphics-2026\project-3_animated_story\background-1.jpg
+	E:\vanier\motion-graphics-2026\project-3_animated_story\mg1-lia folder\(Footage)\background-1.jpg
+	E:\vanier\motion-graphics-2026\project-3_animated_story\mg1-lia folder\(Footage)\backgroundLarge-1.jpg
+	E:\vanier\motion-graphics-2026\project-3_animated_story\mg1-lia folder\(Footage)\fly Layers\fly.ai
+	E:\vanier\motion-graphics-2026\project-3_animated_story\mg1-lia folder\(Footage)\fly-slap 2 Layers\the slap! (0-00-00-53).psd
+	E:\vanier\motion-graphics-2026\project-3_animated_story\mg1-lia folder\(Footage)\frog 2 Layers\fly-slap Layers\fly-slap.ai
+	E:\vanier\motion-graphics-2026\project-3_animated_story\mg1-lia folder\(Footage)\frog 2 Layers\frog.ai
+	E:\vanier\motion-graphics-2026\results\mg1-lia-frog-atck.mp4
+	
+Rendering plug-ins:
+	Advanced 3D
+	Classic 3D
+	
+Effects used:  2
+
+Effect:  CC Particle Systems II
+	
+Effect:  Puppet
+	
+
+Layer:  Text Layer
+	External dependencies:  
+		Font family: “Times New Roman”, Font style: “Regular”
+
